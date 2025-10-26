@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Password Generator</title>
+    <script type="module" crossorigin src="./assets/index-XeqgQw-X.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BqoBC9de.css">
+  </head>
+  <body>
+    <div
+      class="min-h-screen bg-[#1e1e1e] text-white flex items-center justify-center px-4"
+    >
+      <div
+        class="bg-[#2b2b2b] p-6 sm:p-8 rounded-2xl shadow-lg w-full max-w-md space-y-6"
+      >
+        <h1 class="text-2xl font-bold text-center">Password Generator</h1>
+
+        <input
+          id="InputShow"
+          type="password"
+          readonly
+          class="w-full p-3 rounded bg-gray-100 text-black font-mono text-center tracking-wider text-lg"
+        />
+        <p id="Message" class="text-center text-sm h-5"></p>
+
+        <div class="grid grid-cols-2 sm:grid-cols-2 gap-3 text-sm">
+          <label class="flex items-center gap-2">
+            <input
+              type="checkbox"
+              id="LowerCase"
+              checked
+              class="accent-green-500 cursor-pointer"
+            />
+            Lowercase
+          </label>
+          <label class="flex items-center gap-2">
+            <input
+              type="checkbox"
+              id="UperCase"
+              checked
+              class="accent-green-500 cursor-pointer"
+            />
+            Uppercase
+          </label>
+          <label class="flex items-center gap-2">
+            <input
+              type="checkbox"
+              id="Numbers"
+              checked
+              class="accent-green-500 cursor-pointer"
+            />
+            Numbers
+          </label>
+          <label class="flex items-center gap-2">
+            <input
+              type="checkbox"
+              id="Symbols"
+              checked
+              class="accent-green-500 cursor-pointer"
+            />
+            Symbols
+          </label>
+        </div>
+
+        <div class="grid grid-cols-2 sm:grid-cols-2 gap-3">
+          <button
+            id="BtnCreate"
+            class="bg-green-500 hover:bg-green-600 transition-all text-white rounded px-4 py-2 font-semibold cursor-pointer"
+          >
+            Generate
+          </button>
+          <button
+            id="BtnCopy"
+            class="bg-blue-500 hover:bg-blue-600 transition-all text-white rounded px-4 py-2 font-semibold cursor-pointer"
+          >
+            Copy
+          </button>
+          <button
+            id="ShowAndHide"
+            class="bg-gray-500 hover:bg-gray-600 transition-all text-white rounded px-4 py-2 font-semibold cursor-pointer"
+          >
+            Visible
+          </button>
+          <button
+            id="BtnDelete"
+            class="bg-red-500 hover:bg-red-600 transition-all text-white rounded px-4 py-2 font-semibold cursor-pointer"
+          >
+            Reset
+          </button>
+        </div>
+      </div>
+    </div>
+
+  </body>
+</html>
